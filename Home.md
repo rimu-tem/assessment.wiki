@@ -6,6 +6,6 @@
 
 ## 診断結果
 
-[こちら](Results)
+[診断結果](Results)
 
 [こちらのリンクから遊べます](https://rimu-tem.github.io/assessment/)
