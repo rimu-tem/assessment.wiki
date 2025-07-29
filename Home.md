@@ -1,5 +1,7 @@
 # あなたのいいところ診断について
 
+[こちらのリンクから遊べます](https://rimu-tem.github.io/assessment/)
+
 ## 使い方
 
 あなたの名前を入力して診断するボタンを押してください。
@@ -9,4 +11,3 @@
 [こちら](Results)
 
 
-[こちらのリンクから遊べます](https://rimu-tem.github.io/assessment/)
