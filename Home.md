@@ -4,4 +4,8 @@
 
 あなたの名前を入力して診断するボタンを押してください。
 
+## 診断結果
+
+[こちら](Results)
+
 [こちらのリンクから遊べます](https://rimu-tem.github.io/assessment/)
